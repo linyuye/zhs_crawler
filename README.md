@@ -141,4 +141,4 @@ signature = hashlib.md5(sign_string.encode('utf-8')).hexdigest()
 - **错误处理**：完整的异常捕获和处理机制  
 
 ## License  
-This project is licensed under the MIT License - see the [LICENSE](./LICENSE) file for details.  
+The current version is licensed under the [MIT + NO CLAUDE License (MITNC-1.0)](LICENSE).  
